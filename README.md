@@ -65,7 +65,7 @@ Student report with:
 
 ## 👩‍💻 Author
 
-Swati Pohare
+Swati Nikalje
 
 ## ⭐ Future Improvements
 
